@@ -1,0 +1,12 @@
+아라리 오디오에 포함된 외부 구성 요소와 라이선스
+
+아라리 오디오 자체는 GNU GPLv3 로 배포합니다 (LICENSE).
+
+- Qt / PySide6 ........ LGPLv3                  https://www.qt.io/licensing
+- numpy ............... BSD-3-Clause
+- soundfile ........... BSD-3-Clause; 포함된 libsndfile: LGPL-2.1, LAME(MP3): LGPL, mpg123: LGPL
+- sounddevice ......... MIT; 포함된 PortAudio: MIT
+- imageio-ffmpeg ...... BSD-2-Clause; 포함된 FFmpeg 실행 파일: GPLv3 빌드
+                        FFmpeg 소스: https://ffmpeg.org/download.html
+                        빌드 설정: https://github.com/imageio/imageio-binaries
+- Pretendard 글꼴 ..... SIL Open Font License 1.1 (assets/fonts/LICENSE-Pretendard.txt)
